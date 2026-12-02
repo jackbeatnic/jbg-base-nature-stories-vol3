@@ -1,0 +1,6 @@
+{
+  "collection_id": "base_nature_stories_vol3",
+  "repo": "jbg-base-nature-stories-vol3",
+  "holds": ["promo/base_nature_stories_vol3/", "promo_banner/base_nature_stories_vol3/"],
+  "map": "jackbeatnic.github.io: data/board_hosts.json"
+}
